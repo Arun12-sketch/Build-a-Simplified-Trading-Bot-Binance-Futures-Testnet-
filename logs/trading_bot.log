@@ -1,0 +1,6 @@
+2026-03-28 00:09:13 | INFO | BinanceFuturesTestnetClient | API request | POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1774636753666, 'recvWindow': 5000}
+2026-03-28 00:09:13 | INFO | BinanceFuturesTestnetClient | API response | status=401 | body={'code': -2014, 'msg': 'API-key format invalid.'}
+2026-03-28 00:09:13 | ERROR | BinanceFuturesTestnetClient | Binance API returned failure: {'code': -2014, 'msg': 'API-key format invalid.'}
+2026-03-28 00:11:48 | INFO | BinanceFuturesTestnetClient | API request | POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1774636908671, 'recvWindow': 5000}
+2026-03-28 00:11:48 | INFO | BinanceFuturesTestnetClient | API response | status=401 | body={'code': -2014, 'msg': 'API-key format invalid.'}
+2026-03-28 00:11:48 | ERROR | BinanceFuturesTestnetClient | Binance API returned failure: {'code': -2014, 'msg': 'API-key format invalid.'}
